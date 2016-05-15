@@ -1,7 +1,7 @@
 
-GO
-Python
-Node.js
+* GO
+* Python
+* Node.js
 
 Setup
 
