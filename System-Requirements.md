@@ -1,1 +1,7 @@
-Welcome to the spigo wiki!
+
+GO
+Python
+Node.js
+
+Setup
+
